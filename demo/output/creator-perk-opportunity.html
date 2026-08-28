@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator Perk Opportunity</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17190e;
+      --muted: #4a4d3a;
+      --paper: #f7f8ec;
+      --canvas: #f7f8ec;
+      --line: #17190e;
+      --lime: #d9f542;
+      --lime-soft: #edf9c6;
+      --pink: #ff5fa2;
+      --pink-soft: #ffe1ef;
+      --white: #ffffff;
+      --shadow: 9px 9px 0 var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; min-height: 100%; }
+
+    body {
+      background: var(--pink);
+      color: var(--ink);
+      font-family: Archivo, "Archivo Fallback", Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    main {
+      width: min(1440px, calc(100% - 48px));
+      margin: 24px auto;
+      background: var(--paper);
+      border: 3px solid var(--ink);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(360px, 0.75fr);
+      gap: 32px;
+      padding: 34px 40px 30px;
+      background: var(--lime);
+      border-bottom: 3px solid var(--ink);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 15px;
+      padding: 6px 12px 5px;
+      color: var(--ink);
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 920px;
+      margin: 0;
+      font-family: "Bricolage Grotesque", "Bricolage Grotesque Fallback", "Arial Black", Arial, sans-serif;
+      font-size: clamp(2.35rem, 4vw, 4.3rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.02;
+    }
+
+    h1 .highlight {
+      display: inline;
+      padding: 0 0.12em 0.04em;
+      color: var(--white);
+      background: var(--pink);
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .why {
+      max-width: 900px;
+      margin: 18px 0 0;
+      color: #3a3d2c;
+      font-size: clamp(1rem, 1.3vw, 1.25rem);
+    }
+
+    .status-panel {
+      align-self: stretch;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+      padding: 24px;
+      color: var(--ink);
+      background: var(--white);
+      border: 3px solid var(--ink);
+      border-radius: 16px;
+      box-shadow: 7px 7px 0 var(--ink);
+    }
+
+    .badge {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 13px;
+      color: var(--ink);
+      background: var(--lime);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    .badge::before {
+      width: 9px;
+      height: 9px;
+      background: var(--ink);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .status-panel h2 {
+      margin: 0;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .contents {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+
+    .format {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .evidence {
+      padding: 26px 40px 22px;
+      background: var(--paper);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 15px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-family: "Bricolage Grotesque", "Bricolage Grotesque Fallback", "Arial Black", Arial, sans-serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .source-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .source-card {
+      min-width: 0;
+      padding: 17px 18px 15px;
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: 13px;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .source-card:nth-child(2) { background: var(--lime-soft); }
+    .source-card:nth-child(3) { background: var(--pink-soft); }
+
+    .source-card::before {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 2px 7px;
+      background: var(--ink);
+      color: var(--lime);
+      border-radius: 5px;
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      content: "SOURCE";
+    }
+
+    .source-card h3 {
+      margin: 0 0 10px;
+      font-family: "Bricolage Grotesque", "Bricolage Grotesque Fallback", "Arial Black", Arial, sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    blockquote {
+      min-height: 3.35em;
+      margin: 0 0 13px;
+      color: var(--ink);
+      font-family: Archivo, "Archivo Fallback", Arial, sans-serif;
+      font-size: 0.93rem;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    blockquote::before { content: "“"; color: var(--pink); font-size: 1.45em; line-height: 0; }
+    blockquote::after { content: "”"; }
+
+    .source-meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.7rem;
+      line-height: 1.45;
+    }
+
+    a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 2px;
+      overflow-wrap: anywhere;
+    }
+
+    .bottom {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 18px;
+      padding: 0 40px 28px;
+    }
+
+    .cta {
+      padding: 18px 20px;
+      background: var(--pink);
+      border: 2px solid var(--ink);
+      border-radius: 13px;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .cta h2, .limitations h2 {
+      margin: 0 0 7px;
+      font-size: 0.75rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .cta p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .limitations {
+      padding: 18px 20px;
+      background: var(--lime);
+      border: 2px solid var(--ink);
+      border-radius: 13px;
+    }
+
+    .limitations ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 12px 40px 14px;
+      color: var(--paper);
+      background: var(--ink);
+      font-size: 0.68rem;
+    }
+
+    footer p { margin: 0; }
+    footer a { color: var(--lime); }
+
+    @media (max-width: 1050px) {
+      main { width: min(100% - 28px, 900px); margin: 14px auto; }
+      .hero { grid-template-columns: 1fr; }
+      .source-grid { grid-template-columns: 1fr; }
+      blockquote { min-height: auto; }
+      .bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      main { width: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+      .hero, .evidence { padding-left: 22px; padding-right: 22px; }
+      .bottom { padding-left: 22px; padding-right: 22px; }
+      .section-heading, footer { align-items: flex-start; flex-direction: column; }
+      footer { padding-left: 22px; padding-right: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <section aria-labelledby="opportunity-title">
+        <p class="eyebrow">Personalized perk opportunity</p>
+        <h1 id="opportunity-title" aria-label="Monthly Puzzle Companion Workbook">Monthly Puzzle Companion <span class="highlight">Workbook</span></h1>
+        <p class="why">Three recent videos explicitly reference a recurring monthly puzzle series. That gives enough evidence to suggest one matching digital perk.</p>
+      </section>
+
+      <aside class="status-panel" aria-label="Recommendation summary">
+        <div class="badge">Evidence check: Passed</div>
+        <h2>Proposed workbook contents</h2>
+        <p class="contents">A downloadable workbook for each recurring puzzle, with a clean problem statement, working space, a three-stage hint ladder, and an annotated solution page aligned to the video.</p>
+        <p class="format">Format: downloadable workbook · Pattern found: recurring monthly puzzle series</p>
+      </aside>
+    </header>
+
+    <section class="evidence" aria-labelledby="evidence-title">
+      <div class="section-heading">
+        <h2 id="evidence-title">What the source material says</h2>
+        <p>Three exact excerpts from the supplied 8-video snapshot</p>
+      </div>
+
+      <div class="source-grid">
+        <article class="source-card">
+          <h3>The jumping pegs puzzle</h3>
+          <blockquote>Part of a series of monthly puzzles with MoMath.</blockquote>
+          <p class="source-meta"><a href="https://www.youtube.com/watch?v=rYyJm1tD3d0">youtube.com/watch?v=rYyJm1tD3d0</a><br>Retrieved 2026-08-28T15:15:46.780Z</p>
+        </article>
+
+        <article class="source-card">
+          <h3>The 64 sugar cubes puzzle</h3>
+          <blockquote>See all monthly puzzles: https://momath.org/mindbenders/</blockquote>
+          <p class="source-meta"><a href="https://www.youtube.com/watch?v=6XPlmCDNLNc">youtube.com/watch?v=6XPlmCDNLNc</a><br>Retrieved 2026-08-28T15:15:46.780Z</p>
+        </article>
+
+        <article class="source-card">
+          <h3>100 random chords, how many intersections?</h3>
+          <blockquote>Part of a series of monthly puzzles done in collaboration with MoMath.</blockquote>
+          <p class="source-meta"><a href="https://www.youtube.com/watch?v=wGffBCfrAsE">youtube.com/watch?v=wGffBCfrAsE</a><br>Retrieved 2026-08-28T15:15:46.780Z</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bottom">
+      <aside class="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Interest-test CTA</h2>
+        <p>Would you use a monthly puzzle companion workbook with working space, staged hints, and an annotated solution after each video?</p>
+      </aside>
+
+      <aside class="limitations" aria-labelledby="limitations-title">
+        <h2 id="limitations-title">Limitations</h2>
+        <ul>
+          <li>Based only on the supplied 8-video snapshot retrieved on 2026-08-28.</li>
+          <li>Existing offers outside the supplied snapshot were not checked.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <footer>
+      <p>Snapshot source: <a href="https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw">youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw</a></p>
+      <p>Retrieved 2026-08-28T15:15:46.780Z</p>
+    </footer>
+  </main>
+</body>
+</html>

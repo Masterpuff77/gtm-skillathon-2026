@@ -17,15 +17,26 @@
 
 ## Representative run
 
-The judged path uses a committed, genuinely sourced, timestamped public YouTube snapshot—not live channel acquisition. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md); the validated result is written to [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md).
+The judged path uses a committed, genuinely sourced, timestamped public YouTube snapshot—not live channel acquisition.
+
+1. Run the existing [`demo/seed-prompt.md`](demo/seed-prompt.md).
+2. The canonical validated result is written to [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md).
+3. After the run succeeds, open [`demo/output/creator-perk-opportunity.html`](demo/output/creator-perk-opportunity.html) as the non-technical presentation view.
+4. The HTML visualizes the same representative result and evidence as the validated Markdown.
 
 **Result:** 3Blue1Brown → three explicit references to a recurring monthly-puzzle pattern → **Monthly Puzzle Companion Workbook**.
 
-**Evidence:** `deterministic-pass`, three exact video-description excerpts, YouTube URLs, retrieval timestamps, deterministic limitations, and a hypothetical interest-test CTA.
+### Show this
+
+- **Monthly Puzzle Companion Workbook**
+- **Evidence check: Passed**
+- The three source cards and exact excerpts
+- The hypothetical interest-test CTA
+- The snapshot limitations
 
 **GTM use:** The result can act as a personalized acquisition hook for Saucefox: first show a creator what useful perk they could offer, then let them configure it as a free gated audience-growth mechanic.
 
-**Genuine fallback:** If the live run stalls, open [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md). It was produced by the successful offline intended run on `2026-08-28 15:36:09 UTC` in `13.544 s`; it was not reconstructed afterward.
+**Genuine fallback:** If the live run stalls or fails, the committed [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md) remains authoritative. It was produced by the successful offline intended run on `2026-08-28 15:36:09 UTC` in `13.544 s`; it was not reconstructed afterward. The committed HTML may still be used to visually present that genuine fallback result.
 
 ## Observed evaluations
 
