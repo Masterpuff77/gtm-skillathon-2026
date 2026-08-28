@@ -1,44 +1,40 @@
-# Run sheet
+# Saucefox — Creator Perk Opportunity
 
-The organizer presents this repository for you, in 2 minutes, without having seen it before. Write every line for them. Replace every `TODO`. Keep it to one screen.
+**Team:** Saucefox — Cristian Coc  
+**Track:** `personalized-growth-engines`
 
-## Say this — 20 seconds
+## Project
 
-**Team:** TODO
+**Who has the problem:** A growth operator at a creator-growth SaaS evaluating educational YouTube creators.
 
-**Track:** TODO
+**The GTM problem:** Saucefox lets creators grow their audience by offering a free digital perk gated by a channel subscription or membership. But creators may not know what useful perk they could offer. Manually inspecting their content for a defensible opportunity is slow and easy to overinterpret.
 
-**Who has the problem:** TODO one named user role at one kind of company
+**The job this skill does:** Given a sourced snapshot of 6–8 recent public videos, identify exactly one companion digital perk grounded in a repeated educational content pattern, or abstain when the evidence is insufficient.
 
-**The job this skill does:** TODO one sentence
+**How it works:** A deterministic inspector must qualify the repeated pattern before the model is allowed to recommend anything. **The model cannot decide whether the evidence is strong enough.**
 
-**Boundary — what it never does:** TODO
+**Boundary:** Never claim audience demand, purchase intent, willingness to pay, novelty, availability, or commercial performance.
 
-## Run this — 60 seconds
+## Representative run
 
-1. Codex is open at the repository root.
-2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for: TODO the one visible thing that proves it worked (a file written, a table printed, a decision with sources)
-4. If nothing visible after 60 seconds, open the fallback: [`demo/output/TODO`](demo/output/)
+The judged path uses a committed, genuinely sourced, timestamped public YouTube snapshot—not live channel acquisition. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md); the validated result is written to [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md).
 
-## Show this — 25 seconds
+**Result:** 3Blue1Brown → three explicit references to a recurring monthly-puzzle pattern → **Monthly Puzzle Companion Workbook**.
 
-**Result:** TODO what the output is and what a user does with it
+**Evidence:** `deterministic-pass`, three exact video-description excerpts, YouTube URLs, retrieval timestamps, deterministic limitations, and a hypothetical interest-test CTA.
 
-**Evidence:** TODO where the sources, retrieval dates, and confidence are visible in the output
+**GTM use:** The result can act as a personalized acquisition hook for Saucefox: first show a creator what useful perk they could offer, then let them configure it as a free gated audience-growth mechanic.
 
-**Fallback output was produced:** TODO date, time, and how
+**Genuine fallback:** If the live run stalls, open [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md). It was produced by the successful offline intended run on `2026-08-28 15:36:09 UTC` in `13.544 s`; it was not reconstructed afterward.
 
-## Evals — 10 seconds
+## Observed evaluations
 
-| Case | Result | Where |
+| Case | Result | Evidence |
 | --- | --- | --- |
-| Intended | TODO pass/fail in one clause | [`demo/evals.md`](demo/evals.md) |
-| Insufficient evidence | TODO | [`demo/evals.md`](demo/evals.md) |
-| Failure / exclusion | TODO | [`demo/evals.md`](demo/evals.md) |
+| Intended | PASS — one perk, three exact sources | [`demo/evals.md`](demo/evals.md) |
+| Insufficient evidence | PASS — deterministic abstention | [`demo/evals.md`](demo/evals.md) |
+| Failure / exclusion | PASS — prohibited demand claim rejected | [`demo/evals.md`](demo/evals.md) |
 
-## Close — 5 seconds
+**Reusable on:** Another sourced 6–8-video snapshot from one educational/tutorial creator, without changing the skill.
 
-**Reusable on:** TODO what other inputs of the same kind this works on unchanged
-
-**Material limitation:** TODO the honest one
+**Material limitation:** The result is based only on the supplied snapshot. It establishes a content pattern, not audience demand or commercial performance; existing offers outside the snapshot were not checked.

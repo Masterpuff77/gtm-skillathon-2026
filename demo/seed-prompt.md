@@ -1,1 +1,1 @@
-$TODO-skill-name Use the input at demo/input/TODO-file and produce TODO the observable result named in DEMO.md.
+$creator-perk-opportunity Use only the committed snapshot at `demo/input/3blue1brown-monthly-puzzles.json`; make no network request. Produce the validated result at `demo/output/creator-perk-opportunity.md`, containing exactly one evidence-backed companion digital perk or an abstention according to the deterministic inspector.

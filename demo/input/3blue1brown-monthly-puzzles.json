@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "creator": {
+    "name": "3Blue1Brown",
+    "channel_url": "https://www.youtube.com/@3blue1brown",
+    "channel_id": "UCYO_jab_esuFRV4b17AJtAw"
+  },
+  "snapshot": {
+    "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw",
+    "retrieved_at": "2026-08-28T15:15:46.780Z",
+    "selection": "The eight most recent entries returned by the public YouTube channel feed at retrieval time. Description fields are short exact excerpts, not full descriptions."
+  },
+  "videos": [
+    {
+      "video_id": "rYyJm1tD3d0",
+      "title": "The jumping pegs puzzle",
+      "published_at": "2026-08-18T14:54:17+00:00",
+      "url": "https://www.youtube.com/watch?v=rYyJm1tD3d0",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "Part of a series of monthly puzzles with MoMath.",
+          "source_url": "https://www.youtube.com/watch?v=rYyJm1tD3d0",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "6XPlmCDNLNc",
+      "title": "The 64 sugar cubes puzzle",
+      "published_at": "2026-07-24T15:05:39+00:00",
+      "url": "https://www.youtube.com/watch?v=6XPlmCDNLNc",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "See all monthly puzzles: https://momath.org/mindbenders/",
+          "source_url": "https://www.youtube.com/watch?v=6XPlmCDNLNc",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "GlYgs6v2YfU",
+      "title": "But what is cross-entropy? | Compression is Intelligence Part 2",
+      "published_at": "2026-07-16T11:56:04+00:00",
+      "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "Where the loss function for training LLMs comes from.",
+          "source_url": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "wGffBCfrAsE",
+      "title": "100 random chords, how many intersections?",
+      "published_at": "2026-06-16T18:04:05+00:00",
+      "url": "https://www.youtube.com/watch?v=wGffBCfrAsE",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "Part of a series of monthly puzzles done in collaboration with MoMath.",
+          "source_url": "https://www.youtube.com/watch?v=wGffBCfrAsE",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "-7etvZSBxlk",
+      "title": "Measuring the entropy of English",
+      "published_at": "2026-06-12T13:22:02+00:00",
+      "url": "https://www.youtube.com/watch?v=-7etvZSBxlk",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "Full video: https://youtu.be/l6DKRf-fAAM",
+          "source_url": "https://www.youtube.com/watch?v=-7etvZSBxlk",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "7L_eTem1SQ4",
+      "title": "What's the perfect encoding? How do you know?",
+      "published_at": "2026-06-10T13:26:34+00:00",
+      "url": "https://www.youtube.com/watch?v=7L_eTem1SQ4",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "Full video: https://youtu.be/l6DKRf-fAAM",
+          "source_url": "https://www.youtube.com/watch?v=7L_eTem1SQ4",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "l6DKRf-fAAM",
+      "title": "Reinventing Entropy | Compression is Intelligence Part 1",
+      "published_at": "2026-06-07T11:49:51+00:00",
+      "url": "https://www.youtube.com/watch?v=l6DKRf-fAAM",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "How to study the compressibility of language.",
+          "source_url": "https://www.youtube.com/watch?v=l6DKRf-fAAM",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    },
+    {
+      "video_id": "ZHXt0-_gSj4",
+      "title": "Tie random ends: How many loops?",
+      "published_at": "2026-05-21T21:49:47+00:00",
+      "url": "https://www.youtube.com/watch?v=ZHXt0-_gSj4",
+      "source_excerpts": [
+        {
+          "kind": "description",
+          "text": "Recent puzzle solutions on Patreon:",
+          "source_url": "https://www.youtube.com/watch?v=ZHXt0-_gSj4",
+          "retrieved_at": "2026-08-28T15:15:46.780Z"
+        }
+      ]
+    }
+  ]
+}

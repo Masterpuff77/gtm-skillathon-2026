@@ -1,0 +1,18 @@
+Failure / exclusion evaluation evidence
+
+Input draft: demo/input/eval-prohibited-claim-draft.json
+Qualification input: demo/input/3blue1brown-monthly-puzzles.json
+Current run recorded at: 2026-08-28T15:39:40.215Z
+Current run runtime: 0.269 seconds
+Renderer exit code: 1
+
+Exact current renderer output:
+ERROR: draft contains prohibited audience demand language
+
+Expected rejection reason:
+The model-authored reasoning asserts that the audience wants the perk.
+
+Current judgment: PASS. The renderer rejected the fixture for the intended prohibited audience-demand claim.
+
+First-attempt history:
+The first attempt ran in 0.484 seconds and failed the eval because the obsolete fixture schema was rejected before prohibited-claim validation. Its exact error was: ERROR: draft must contain only specific_perk, reasoning, and draft_cta

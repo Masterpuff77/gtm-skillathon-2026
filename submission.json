@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "team": {
-    "name": "TODO team name",
-    "members": ["TODO member 1"]
+    "name": "Saucefox",
+    "members": ["Cristian Coc"]
   },
-  "track": "TODO one of: ai-search-optimization | personalized-growth-engines | churn-detection | synthetic-buyer-simulations | plg-automation | multi-agent-orchestration | custom",
-  "problem": "TODO one sentence: who has what GTM problem and what the skill produces",
-  "entry_skill": ".agents/skills/TODO-skill-name/SKILL.md",
+  "track": "personalized-growth-engines",
+  "problem": "A growth operator at a creator-growth SaaS needs to turn repeated educational YouTube content patterns into one evidence-backed personalized acquisition hook without inventing audience demand.",
+  "entry_skill": ".agents/skills/creator-perk-opportunity/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/TODO-skill-name/SKILL.md", "role": "TODO the one job this skill owns" }
+    { "path": ".agents/skills/creator-perk-opportunity/SKILL.md", "role": "Deterministically qualifies a creator-video pattern, then renders one constrained companion perk or abstention." }
   ],
   "seed_prompt": "demo/seed-prompt.md",
-  "input": "demo/input/TODO-file",
-  "output": "demo/output/TODO-file",
+  "input": "demo/input/3blue1brown-monthly-puzzles.json",
+  "output": "demo/output/creator-perk-opportunity.md",
   "evals": "demo/evals.md",
   "run_sheet": "DEMO.md"
 }
