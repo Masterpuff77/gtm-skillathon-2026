@@ -19,10 +19,11 @@
 
 The judged path uses a committed, genuinely sourced, timestamped public YouTube snapshot—not live channel acquisition.
 
-1. Run the existing [`demo/seed-prompt.md`](demo/seed-prompt.md).
-2. The canonical validated result is written to [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md).
-3. After the run succeeds, open [`demo/output/creator-perk-opportunity.html`](demo/output/creator-perk-opportunity.html) as the non-technical presentation view.
-4. The HTML visualizes the same representative result and evidence as the validated Markdown.
+1. Paste the existing [`demo/seed-prompt.md`](demo/seed-prompt.md).
+2. The skill writes the canonical validated result to [`demo/output/creator-perk-opportunity.md`](demo/output/creator-perk-opportunity.md).
+3. Codex then opens the committed [`demo/output/creator-perk-opportunity.html`](demo/output/creator-perk-opportunity.html) presentation view automatically in the built-in browser.
+4. If automatic opening fails, manually open the same HTML file; it visualizes the same representative result and evidence as the validated Markdown.
+5. If the skill itself stalls or fails, the committed Markdown fallback remains authoritative.
 
 **Result:** 3Blue1Brown → three explicit references to a recurring monthly-puzzle pattern → **Monthly Puzzle Companion Workbook**.
 
